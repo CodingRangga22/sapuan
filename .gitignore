@@ -1,0 +1,10 @@
+kit/
+flight-setup/
+.claude/
+PROMPT-claude-code-flight2.md
+out/
+tmp/
+*.tar.gz
+contact-sheet-*.png
+node_modules/
+SUBMIT-flight.md
