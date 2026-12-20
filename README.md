@@ -1,5 +1,11 @@
 # SAPUAN
 
+[![make.fun · best-flight-game-20261220-1200](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261220-1200/CodingRangga22/sapuan/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261220-1200/CodingRangga22/sapuan/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+
+An entry for the [make.fun flight bounty](https://make.fun/bounty/best-flight-game-20261220-1200).
+
 **Fly the swath at three metres: every litre you spray makes her lighter and harder to hold down.**
 
 A crop-duster game in plain browser JavaScript, true 3D on a 2D canvas, no libraries and nothing
